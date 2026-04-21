@@ -1,0 +1,128 @@
+{
+  "DIARCARE": {
+    "subdomain": "Diarrhoea",
+    "description": "Care seeking for diarrhoea - Percentage of children under age five who had diarrhoea in the two weeks preceding the survey for whom advice or treatment was sought from a health facility or provider",
+    "numerator": "Careseeking for diarrhoea - Percentage of children under age five who had diarrhoea in the two weeks preceding the survey for whom advice or treatment was sought from a health facility or provider",
+    "denominator": "Total number of children under age 5 with diarrhoea in the 2 weeks preceding the survey",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "ORS": {
+    "subdomain": "Diarrhoea",
+    "description": "Diarrhoea treatment with ORS -Percentage of children under  age five who had diarrhoea in the two weeks preceding the survey and were given oral rehydration salts (ORS packets or pre-packaged ORS fluids)",
+    "numerator": "Number of children under age 5 with diarrhoea in the two weeks preceding the survey who received ORS",
+    "denominator": "Total number of children under age 5 with diarrhoea  in the two weeks preceding the survey",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "ORTCF": {
+    "subdomain": "Diarrhoea",
+    "description": "Diarrhoea treatment - Percentage of children under age 5  who had diarrhoea and  received oral rehydration therapy (oral rehydration salts OR recommended homemade fluids OR increased fluids) AND continued feeding.",
+    "numerator": "Number of children under age 5 with diarrhoea in the last 2 weeks who received ORT (ORS packet, pre-packaged ORS fluid, recommended homemade fluid or increased fluids) and continued feeding during the episode of diarrhoea",
+    "denominator": "Total number of children under age 5 with diarrhoea in the last 2 weeks",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "ORSZINC": {
+    "subdomain": "Diarrhoea",
+    "description": "Diarrhoea treatment with ORS and Zinc - Percentage of  children under age five who had diarrhoea in the two weeks preceding the survey and were given ORS and Zinc",
+    "numerator": "Number of children under age 5 with diarrhoea in the two weeks preceding the survey who received ORS and zinc",
+    "denominator": "Total number of children under age 5 with diarrhoea in the two weeks preceding the survey",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "ZINC": {
+    "subdomain": "Diarrhoea",
+    "description": "Diarrhoea treatment with zinc - Percentage of children under age 5  with diarrhoea who received zinc supplements",
+    "numerator": "Number of children under age 5 with diarrhoea in the last 2 weeks who received zinc",
+    "denominator": "Total number of children under age 5 with diarrhoea in the last 2 weeks",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "IPTP": {
+    "subdomain": "Malaria",
+    "description": "IPTP for pregnant women - Percentage of women (aged 15\u201349)  who received three or more doses of intermittent preventive treatment during antenatal care visits during their last pregnancy",
+    "numerator": "Number of women age 15-49 years who received three or more doses of SP/Fansidar, at least one of which was received during an ANC visit, to prevent malaria during their last pregnancy that led to a live birth in the last 2 or 5 years",
+    "denominator": "Total number of women age 15-49 years with a live birth in the last 2 or 5 years",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": "NB: Since 2012, in countries with moderate to high rates of malaria transmission, WHO recommends intermittent preventive treatment (IPTp) during pregnancy, with sulfadoxine-pyrimethamine (SP) dispensed to all pregnant women at each scheduled antenatal visit, starting in the second trimester. This change in recommendation implies a change in the indicator. \""
+  },
+  "ITN": {
+    "subdomain": "Malaria",
+    "description": "ITN use by children - Percentage of children under age 5 who  slept under an insecticide-treated mosquito net the night prior to the survey.",
+    "numerator": "Number of children under age 5 who slept under an ITN the previous night",
+    "denominator": "Total number of children under age 5 who spent the previous night in the interviewed households",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "ITN2": {
+    "subdomain": "Malaria",
+    "description": "Household with ITN and/or IRS - Percentage of households  with at least one ITN for every two persons and /or IRS in the past 12 months",
+    "numerator": "Number of households surveyed with at least one ITN for every two people or IRS sprayed in the last 12 months",
+    "denominator": "Total number of households surveyed",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "ITNOWN": {
+    "subdomain": "Malaria",
+    "description": "Percentage of households with at least one insecticide  treated mosquito net (ITN)",
+    "numerator": "Number of households with at least one ITN",
+    "denominator": "Total number of households",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "ITNPREG": {
+    "subdomain": "Malaria",
+    "description": "Pregnant women sleeping under ITN - Percentage of  pregnant women (age 15-49) who slept under an insecticide-treated net the previous night",
+    "numerator": "Number of pregnant women who slept under an ITN the previous night",
+    "denominator": "Total number of pregnant women",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "MLRACT": {
+    "subdomain": "Malaria",
+    "description": "Malaria, 1st line treatment- Percentage of febrile children  under age 5 receiving ACT (first-line antimalarial drug), among those receiving any antimalarial drugs.",
+    "numerator": "Number of children under age 5 with fever in the last 2 weeks who received ACT (or other first-line treatment according to national policy)",
+    "denominator": "Total number of children under age 5 with fever in the last 2 weeks who received any anti-malarial drugs",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "MLRCARE": {
+    "subdomain": "Malaria",
+    "description": "Careseeking for febrile children - Percentage of children  under age 5 with fever for whom advice or treatment was sought",
+    "numerator": "Number of children under age 5 with fever in the last 2 weeks for whom advice or treatment was sought from a health facility or provider",
+    "denominator": "Total number of children under age 5 with fever in the last 2 weeks",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "MLRDIAG": {
+    "subdomain": "Malaria",
+    "description": "Malaria diagnostics - Percentage of febrile children under  age 5  who had a finger or heel stick for malaria testing.",
+    "numerator": "Number of children under age 5 with fever in the last 2 weeks who had a finger or heel stick for malaria testing",
+    "denominator": "Total number of children under age 5 with fever in the last 2 weeks",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  },
+  "PNEUCARE": {
+    "subdomain": "Pneumonia",
+    "description": "Careseeking for ARI - Percentage of children under age 5 with acute respiratory infection symptoms whom advice or treatment was sought from a health facility or provider",
+    "numerator": "Number of children under age 5 with ARI symptoms in the last 2 weeks for whom advice or treatment was sought from a health facility or provider",
+    "denominator": "Total number of children under age 5 with ARI symptoms in the last 2 weeks",
+    "source": "Household surveys including MICS, DHS and other national surveys",
+    "provider": "UNICEF",
+    "notes": ""
+  }
+}

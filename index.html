@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Child Health Coverage Explorer</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header>
+  <h1>Child Health Coverage Explorer</h1>
+  <p class="sub">UNICEF Child Health Coverage Database, November 2025 &middot; diarrhoea, pneumonia, and malaria indicators from MICS/DHS and other household surveys</p>
+</header>
+
+<div class="app">
+  <aside class="filters">
+    <div class="field">
+      <label for="f-indicator">Indicator</label>
+      <select id="f-indicator"></select>
+      <div id="indicator-desc" class="hint"></div>
+    </div>
+
+    <div class="field">
+      <label for="f-stratifier">Stratifier</label>
+      <select id="f-stratifier"></select>
+    </div>
+
+    <div class="field">
+      <label for="f-level">Level</label>
+      <select id="f-level"></select>
+    </div>
+
+    <div class="field">
+      <label>Year range</label>
+      <div class="year-row">
+        <input type="number" id="f-year-min" min="2000" max="2024" step="1">
+        <span>–</span>
+        <input type="number" id="f-year-max" min="2000" max="2024" step="1">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>UNICEF Reporting Region</label>
+      <div id="f-region" class="checks"></div>
+    </div>
+
+    <div class="field">
+      <label>World Bank Income Group</label>
+      <div id="f-income" class="checks"></div>
+    </div>
+
+    <div class="field">
+      <div class="row">
+        <label for="f-country">Countries</label>
+        <div class="actions">
+          <button type="button" id="country-all">All in region</button>
+          <button type="button" id="country-none">Clear</button>
+        </div>
+      </div>
+      <input type="search" id="f-country-search" placeholder="Filter countries…">
+      <select id="f-country" multiple size="10"></select>
+      <div class="hint" id="country-count"></div>
+    </div>
+
+    <div class="field">
+      <button type="button" id="reset" class="reset">Reset filters</button>
+    </div>
+  </aside>
+
+  <main>
+    <nav class="tabs">
+      <button class="tab active" data-tab="line">Trend (line chart)</button>
+      <button class="tab" data-tab="bar">Latest year (bar chart)</button>
+      <button class="tab" data-tab="agg">Regional aggregates</button>
+      <button class="tab" data-tab="table">Data table</button>
+    </nav>
+
+    <section class="view" id="view-line">
+      <div class="view-header">
+        <h2 id="line-title"></h2>
+        <div class="note" id="line-note"></div>
+      </div>
+      <div class="chart-wrap"><canvas id="line-chart"></canvas></div>
+    </section>
+
+    <section class="view hidden" id="view-bar">
+      <div class="view-header">
+        <h2 id="bar-title"></h2>
+        <div class="note" id="bar-note"></div>
+      </div>
+      <div class="chart-wrap tall"><canvas id="bar-chart"></canvas></div>
+    </section>
+
+    <section class="view hidden" id="view-agg">
+      <div class="view-header">
+        <h2 id="agg-title"></h2>
+        <div class="actions">
+          <label for="agg-category" class="inline-label">Breakdown</label>
+          <select id="agg-category">
+            <option value="UNICEF Reporting Region">UNICEF Reporting Region</option>
+            <option value="UNICEF Reporting Sub-Region">UNICEF Reporting Sub-Region</option>
+            <option value="UNICEF Programme Region">UNICEF Programme Region</option>
+            <option value="World Bank Income Group (2025)">World Bank Income Group</option>
+          </select>
+        </div>
+      </div>
+      <div class="note" id="agg-note"></div>
+      <div class="chart-wrap"><canvas id="agg-chart"></canvas></div>
+      <div class="table-wrap agg-table-wrap">
+        <table id="agg-table">
+          <thead><tr><th>Region</th><th class="num">Period 1<br><span class="th-sub">~2014</span></th><th class="num">Period 2<br><span class="th-sub">~2024</span></th><th class="num">Change (pp)</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="view hidden" id="view-table">
+      <div class="view-header">
+        <h2>Filtered data</h2>
+        <div class="actions">
+          <span class="note" id="table-count"></span>
+          <button type="button" id="download-csv">Download CSV</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="data-table">
+          <thead><tr></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <p>
+    Source: <a href="https://data.unicef.org/topic/child-health/" target="_blank" rel="noopener">UNICEF Data – Child Health</a>.
+    Database version: November 2025.
+    Built for exploratory research; does not represent a decision or recommendation by any organization.
+  </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
